@@ -185,7 +185,7 @@ textarea {
   font: inherit;
 }
 html {
-  font: 150%/1.7em 'Source Sans Pro', sans-serif;
+  font: 112.5%/1.45em 'Source Sans Pro', sans-serif;
   box-sizing: border-box;
   overflow-y: scroll;
 }
@@ -599,7 +599,7 @@ pre tt:after {
 }
 @media only screen and (max-width: 480px) {
   html {
-    font-size: 120%;
+    font-size: 100%;
   }
 }
 
